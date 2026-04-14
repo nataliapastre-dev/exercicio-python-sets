@@ -60,3 +60,13 @@ if exclusivos:
     print(' '.join(sorted(exclusivos)))
 else:
     print("Nenhum")
+
+## 📌 Exemplos de Entrada e Saída
+
+### 🔹 Exemplo 1
+**Entrada:**ana bruno carla
+carla diego
+
+
+**Saída:**
+ana bruno diego
